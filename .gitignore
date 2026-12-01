@@ -1,0 +1,7 @@
+output/
+voices/*.onnx
+voices/*.onnx.json
+config/estado.json
+__pycache__/
+*.pyc
+.env

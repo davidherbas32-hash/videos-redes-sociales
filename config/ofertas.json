@@ -1,0 +1,23 @@
+[
+  {
+    "producto": "Arroz Victoria 2kg",
+    "precio_normal": 18.5,
+    "precio_oferta": 15.0,
+    "descripcion": "Arroz de grano largo, ideal para el almuerzo de toda la semana",
+    "foto": ""
+  },
+  {
+    "producto": "Aceite Fino 1L",
+    "precio_normal": 14.0,
+    "precio_oferta": 12.0,
+    "descripcion": "Aceite vegetal para toda la cocina",
+    "foto": ""
+  },
+  {
+    "producto": "Pan del día",
+    "precio_normal": 0.5,
+    "precio_oferta": 0.5,
+    "descripcion": "Pan fresco todas las mañanas",
+    "foto": ""
+  }
+]

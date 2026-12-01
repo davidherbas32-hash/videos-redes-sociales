@@ -1,0 +1,9 @@
+{
+  "lunes": {"tema": "oferta_semana", "nombre": "Oferta de la semana"},
+  "martes": {"tema": "producto_destacado", "nombre": "Producto destacado"},
+  "miercoles": {"tema": "tip_ahorro", "nombre": "Tip de ahorro para la casa"},
+  "jueves": {"tema": "producto_destacado", "nombre": "Producto destacado"},
+  "viernes": {"tema": "oferta_finde", "nombre": "Oferta de fin de semana"},
+  "sabado": {"tema": "recordatorio", "nombre": "Recordatorio de horario y ubicación"},
+  "domingo": {"tema": "cierre_semana", "nombre": "Agradecimiento y resumen de la semana"}
+}

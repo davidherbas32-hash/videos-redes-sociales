@@ -1,0 +1,13 @@
+{
+  "nombre": "Mi Micromercado",
+  "direccion": "",
+  "horario": "Lunes a sábado, 8:00 a 20:00",
+  "moneda": "Bs.",
+  "tono": "cercano, boliviano, directo, sin tecnicismos, como si hablara el dueño de la tienda",
+  "redes": {
+    "instagram": "",
+    "tiktok": "",
+    "facebook": "",
+    "youtube": ""
+  }
+}
