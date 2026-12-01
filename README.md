@@ -16,13 +16,33 @@ idea_generator.py   → elige el tema del día (calendario.json) y rota entre lo
 script_writer.py    → escribe el guion y el caption (con Claude API si hay ANTHROPIC_API_KEY,
                        o con una plantilla si no la hay — nunca falla por falta de presupuesto)
 tts.py               → convierte el guion en voz con Piper (TTS neuronal, 100% local y gratis)
-video_builder.py     → arma el video final con ffmpeg: imágenes con efecto Ken Burns + voz +
-                        música de fondo + subtítulos quemados, en 1080x1920
+video_builder.py     → arma el video final con ffmpeg: fotos con efecto Ken Burns (si hay) o, si no
+                        hay fotos, una escena animada (escena_animada.py) + voz + música de fondo +
+                        subtítulos quemados, en 1080x1920
 orchestrator.py       → corre todo el pipeline y, si se le pide, publica en Facebook/Instagram/YouTube/TikTok
 ```
 
 Costo de generar el video: **$0**. El único costo posible es la publicación automática (ver abajo),
 y es opcional: el video siempre se genera y queda en `output/<canal>/` aunque no publiques nada.
+
+### Video de un tema puntual ("dibujos animados")
+
+Además del pipeline diario, `src/video_personalizado.py` genera un video suelto a partir de un
+título, un tema y un guion que tú le pases (por ejemplo, un tema que me escribas en el chat):
+
+```bash
+python src/video_personalizado.py \
+  --titulo "¿Las aves son dinosaurios?" \
+  --tema "dinosaurios" \
+  --guion "Texto que se va a narrar..."
+```
+
+Usa `escena_animada.py`: un motor de *motion graphics* 100% local y gratis (sin IA de imagen de
+pago) que dibuja un ícono animado según palabras clave del tema (cohete para espacio, robot para
+IA, cerebro para biología, bombilla para inventos, lupa para curiosidades, chip para tecnología,
+átomo para física, dinosaurio, y una forma genérica para cualquier otro tema) con una entrada con
+rebote, flotado suave y partículas de fondo. Es el mismo motor que usa el pipeline diario cuando no
+hay fotos reales disponibles.
 
 ## Probarlo ahora mismo (sin publicar nada)
 

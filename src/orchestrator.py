@@ -43,6 +43,9 @@ def generar_video_del_dia(canal="ciencia-tecnologia", publicar=False):
     audio_wav = output_dir / f"{nombre_base}.wav"
     video_mp4 = output_dir / f"{nombre_base}.mp4"
 
+    titulo_pantalla = idea.get("dato", {}).get("titulo") if idea.get("tipo") == "datos" else canal_info["nombre"]
+    tema_texto = f"{idea.get('tema', '')} {idea.get('tema_nombre', '')}"
+
     generar_voz(resultado["guion"], audio_wav)
     construir_video(
         fotos=_fotos_para(idea, canal_dir),
@@ -50,7 +53,8 @@ def generar_video_del_dia(canal="ciencia-tecnologia", publicar=False):
         guion=resultado["guion"],
         salida=video_mp4,
         musica=_musica(canal_dir),
-        titulo_placeholder=canal_info["nombre"],
+        titulo_placeholder=titulo_pantalla,
+        tema_texto=tema_texto,
     )
 
     caption_completo = resultado["caption"] + "\n\n" + " ".join(resultado.get("hashtags", []))
