@@ -5,6 +5,11 @@ on:
     - cron: "0 14 * * *"
   workflow_dispatch:
     inputs:
+      canal:
+        description: "Canal a generar"
+        type: choice
+        options: [ciencia-tecnologia, micromercado]
+        default: ciencia-tecnologia
       publicar:
         description: "Publicar en redes (si no, solo genera el video)"
         type: boolean
@@ -45,14 +50,16 @@ jobs:
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
         run: |
-          ARGS=""
-          if [ "${{ github.event.inputs.publicar }}" = "true" ]; then ARGS="--publicar"; fi
+          CANAL="${{ github.event.inputs.canal || 'ciencia-tecnologia' }}"
+          ARGS="--canal=$CANAL"
+          if [ "${{ github.event.inputs.publicar }}" = "true" ]; then ARGS="$ARGS --publicar"; fi
           python src/orchestrator.py $ARGS
 
       - name: Guardar video generado
         uses: actions/upload-artifact@v4
         with:
           name: video-${{ github.run_id }}
-          path: output/*.mp4
+          path: output/**/*.mp4

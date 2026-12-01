@@ -1,0 +1,9 @@
+{
+  "lunes": {"tema": "espacio", "nombre": "Espacio y astronomía"},
+  "martes": {"tema": "inteligencia_artificial", "nombre": "Inteligencia artificial"},
+  "miercoles": {"tema": "biologia", "nombre": "Biología y cuerpo humano"},
+  "jueves": {"tema": "inventos", "nombre": "Inventos e historia de la tecnología"},
+  "viernes": {"tema": "curiosidades", "nombre": "Curiosidades de la ciencia"},
+  "sabado": {"tema": "tecnologia_futuro", "nombre": "Tecnología del futuro"},
+  "domingo": {"tema": "fisica", "nombre": "Física y universo"}
+}

@@ -1,0 +1,43 @@
+[
+  {"categoria": "espacio", "titulo": "Un día más largo que el año", "dato": "En Venus, un día (lo que tarda en girar sobre su propio eje) dura más que su año completo alrededor del Sol."},
+  {"categoria": "espacio", "titulo": "El peso del Sol", "dato": "El Sol concentra más del 99% de toda la masa del sistema solar; todos los planetas juntos son casi nada a su lado."},
+  {"categoria": "espacio", "titulo": "El silencio del espacio", "dato": "En el espacio no se escucha ningún sonido, porque el sonido necesita aire u otro medio para viajar, y ahí no hay."},
+  {"categoria": "espacio", "titulo": "90 minutos para dar la vuelta", "dato": "La Estación Espacial Internacional completa una vuelta entera a la Tierra cada 90 minutos aproximadamente."},
+  {"categoria": "espacio", "titulo": "Más estrellas que arena", "dato": "Se estima que hay más estrellas en el universo observable que granos de arena en todas las playas y desiertos de la Tierra."},
+
+  {"categoria": "inteligencia_artificial", "titulo": "La IA ya jugaba ajedrez en los años 50", "dato": "Los primeros programas capaces de jugar ajedrez aparecieron en la década de 1950, cuando las computadoras casi no podían hacer nada más."},
+  {"categoria": "inteligencia_artificial", "titulo": "Inspirada en el cerebro, pero no igual", "dato": "Las redes neuronales artificiales están inspiradas en cómo se conectan las neuronas del cerebro, pero funcionan con matemáticas, no de forma biológica."},
+  {"categoria": "inteligencia_artificial", "titulo": "Predecir, no entender", "dato": "Un modelo de lenguaje no entiende el texto como una persona: va prediciendo cuál es la palabra más probable que sigue, una y otra vez."},
+  {"categoria": "inteligencia_artificial", "titulo": "Millones de ejemplos para aprender", "dato": "Para reconocer caras o voces, la inteligencia artificial necesita entrenarse con millones de ejemplos antes de poder generalizar a casos nuevos."},
+  {"categoria": "inteligencia_artificial", "titulo": "Un término de 1956", "dato": "La frase 'inteligencia artificial' se usó por primera vez en una conferencia académica en el año 1956."},
+
+  {"categoria": "biologia", "titulo": "Tu piel se renueva sola", "dato": "La piel humana se renueva por completo cada pocas semanas, aunque nunca lo notamos porque pasa poco a poco."},
+  {"categoria": "biologia", "titulo": "Cien mil latidos al día", "dato": "El corazón humano late en promedio más de cien mil veces por día, sin que tengamos que pensar en ello ni un segundo."},
+  {"categoria": "biologia", "titulo": "Un pulpo con tres corazones", "dato": "Los pulpos tienen tres corazones y pueden cambiar de color y textura de piel en fracciones de segundo para camuflarse."},
+  {"categoria": "biologia", "titulo": "Bacterias que pesan como tu cerebro", "dato": "Las bacterias que viven en el intestino humano pesan, en conjunto, algo parecido a lo que pesa el cerebro."},
+  {"categoria": "biologia", "titulo": "El cerebro gasta mucha energía", "dato": "Aunque pesa poco comparado con el resto del cuerpo, el cerebro humano consume una parte muy grande de toda la energía que usamos al día."},
+
+  {"categoria": "inventos", "titulo": "Una computadora del tamaño de un cuarto", "dato": "Las primeras computadoras programables, a mediados del siglo veinte, ocupaban un cuarto entero y pesaban varias toneladas."},
+  {"categoria": "inventos", "titulo": "El velcro nació de una planta", "dato": "El velcro se inventó después de que su creador observara cómo las semillas de una planta se pegaban a la ropa y al pelo de su perro."},
+  {"categoria": "inventos", "titulo": "El primer mensaje de texto", "dato": "El primer SMS de la historia se envió en 1992 y decía simplemente 'Feliz Navidad'."},
+  {"categoria": "inventos", "titulo": "Décadas para llegar al celular", "dato": "La batería de litio que usan hoy los celulares tardó varias décadas de investigación antes de poder usarse en dispositivos pequeños."},
+  {"categoria": "inventos", "titulo": "El código de barras nació en el supermercado", "dato": "El código de barras se inventó pensando en acelerar la fila de las cajas de los supermercados."},
+
+  {"categoria": "curiosidades", "titulo": "La miel casi no se pudre", "dato": "La miel bien cerrada prácticamente no se descompone; pueden pasar siglos y seguir siendo comestible."},
+  {"categoria": "curiosidades", "titulo": "El plátano es una baya", "dato": "Desde el punto de vista botánico, el plátano (banana) se clasifica como una baya, igual que la uva."},
+  {"categoria": "curiosidades", "titulo": "Más caliente que el Sol, por un instante", "dato": "Un rayo puede calentar el aire a su alrededor a una temperatura más alta que la superficie del Sol, aunque solo dure una fracción de segundo."},
+  {"categoria": "curiosidades", "titulo": "Agua en tres estados a la vez", "dato": "Bajo ciertas condiciones de presión y temperatura, el agua puede existir como sólido, líquido y gas en el mismo lugar al mismo tiempo."},
+  {"categoria": "curiosidades", "titulo": "Diamantes desde las profundidades", "dato": "Los diamantes se forman muchos kilómetros bajo tierra, bajo presión y calor extremos, durante millones de años."},
+
+  {"categoria": "tecnologia_futuro", "titulo": "Cargar un auto en minutos", "dato": "Las próximas generaciones de baterías para autos eléctricos buscan cargarse en minutos en lugar de horas."},
+  {"categoria": "tecnologia_futuro", "titulo": "Sensores cada vez más chicos", "dato": "Los sensores se han vuelto tan pequeños que ya se meten en relojes, lentes y hasta en la ropa que usamos."},
+  {"categoria": "tecnologia_futuro", "titulo": "Imprimir en 3D piezas del cuerpo", "dato": "La impresión 3D ya se usa para fabricar piezas de repuesto industriales y hasta prototipos de tejidos para investigación médica."},
+  {"categoria": "tecnologia_futuro", "titulo": "Miles de conexiones a la vez", "dato": "Las redes 5G y las que vienen después buscan conectar miles de dispositivos al mismo tiempo sin perder velocidad."},
+  {"categoria": "tecnologia_futuro", "titulo": "Robots que ven para moverse", "dato": "Los robots que ayudan en fábricas y hospitales dependen cada vez más de cámaras e inteligencia artificial para moverse solos."},
+
+  {"categoria": "fisica", "titulo": "Ocho minutos de luz", "dato": "La luz que sale del Sol tarda unos ocho minutos en llegar hasta la Tierra."},
+  {"categoria": "fisica", "titulo": "Nada más rápido que la luz", "dato": "Según la física que conocemos hoy, nada puede viajar más rápido que la luz en el vacío."},
+  {"categoria": "fisica", "titulo": "El tiempo también se estira", "dato": "Cerca de objetos con mucha gravedad, el tiempo pasa un poquito más lento, tal como lo predijo la teoría de la relatividad."},
+  {"categoria": "fisica", "titulo": "Los agujeros negros no chupan todo", "dato": "Un agujero negro no atrae todo lo que está cerca; solo lo que se acerca demasiado queda atrapado por su gravedad."},
+  {"categoria": "fisica", "titulo": "Lo que vemos es casi nada", "dato": "Toda la materia que podemos ver, como planetas, estrellas y nosotros mismos, sería solo una pequeña parte de todo lo que parece existir en el universo."}
+]
